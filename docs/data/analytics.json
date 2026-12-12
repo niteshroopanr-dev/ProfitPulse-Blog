@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-11T07:03:34.828Z",
+  "generatedAt": "2026-12-12T07:01:11.002Z",
   "totalPosts": 40,
   "categories": [
     {
       "name": "Cash Flow",
       "count": 5,
       "lastDate": "2026-06-16",
-      "daysSinceLast": 178
+      "daysSinceLast": 179
     },
     {
       "name": "Profitability",
       "count": 8,
       "lastDate": "2026-06-17",
-      "daysSinceLast": 177
+      "daysSinceLast": 178
     },
     {
       "name": "Valuation and Exit",
@@ -30,13 +30,13 @@
       "name": "Fractional CFO",
       "count": 7,
       "lastDate": "2026-02-13",
-      "daysSinceLast": 301
+      "daysSinceLast": 302
     },
     {
       "name": "Industry Focus",
       "count": 11,
       "lastDate": "2026-06-14",
-      "daysSinceLast": 180
+      "daysSinceLast": 181
     }
   ],
   "repeatedTerms": [
